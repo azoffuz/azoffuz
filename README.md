@@ -12,7 +12,7 @@
 
   <!-- ================= LIVE STATUS BADGES ================= -->
   <p align="center">
-    <a href="https://visitcount.itsvg.in"><img src="https://visitcount.itsvg.in/api?id=azoffuz&label=PROFILE%20VIEWS&icon=6&color=0" alt="Profile Views" /></a>
+    <a href="https://komarev.com/ghpvc/?username=azoffuz"><img src="https://komarev.com/ghpvc/?username=azoffuz&label=PROFILE+VIEWS&color=0b5cad&style=for-the-badge" alt="Profile Views" /></a>
     <a href="https://github.com/azoffuz?tab=followers"><img src="https://img.shields.io/github/followers/azoffuz?style=for-the-badge&color=0b5cad&labelColor=0d1726&logo=github" alt="Followers" /></a>
     <a href="https://github.com/azoffuz?tab=repositories"><img src="https://img.shields.io/github/stars/azoffuz?style=for-the-badge&color=7dc9ff&labelColor=0d1726&logo=star&logoColor=white" alt="Stars" /></a>
     <img src="https://img.shields.io/badge/LOCATION-TASHKENT%2C%20UZ-122034?style=for-the-badge&labelColor=0d1726" alt="Location" />
@@ -105,22 +105,22 @@ A suite of live, self-hosted products and services running on **Oracle Cloud** +
 
 <p align="center">
   <a href="https://github.com/azoffuz/azoff-launcher">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=azoffuz&repo=azoff-launcher&theme=tokyonight&hide_border=true&bg_color=0d1726&title_color=7dc9ff&icon_color=7dc9ff" alt="azoff-launcher" />
+    <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=azoffuz&repo=azoff-launcher&theme=tokyonight&hide_border=true&bg_color=0d1726&title_color=7dc9ff&icon_color=7dc9ff" alt="azoff-launcher" />
   </a>
   <a href="https://github.com/azoffuz/azoff-keyboard">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=azoffuz&repo=azoff-keyboard&theme=tokyonight&hide_border=true&bg_color=0d1726&title_color=7dc9ff&icon_color=7dc9ff" alt="azoff-keyboard" />
+    <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=azoffuz&repo=azoff-keyboard&theme=tokyonight&hide_border=true&bg_color=0d1726&title_color=7dc9ff&icon_color=7dc9ff" alt="azoff-keyboard" />
   </a>
   <a href="https://github.com/azoffuz/azoffgram">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=azoffuz&repo=azoffgram&theme=tokyonight&hide_border=true&bg_color=0d1726&title_color=7dc9ff&icon_color=7dc9ff" alt="azoffgram" />
+    <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=azoffuz&repo=azoffgram&theme=tokyonight&hide_border=true&bg_color=0d1726&title_color=7dc9ff&icon_color=7dc9ff" alt="azoffgram" />
   </a>
   <a href="https://github.com/azoffuz/ideas-azoff-uz">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=azoffuz&repo=ideas-azoff-uz&theme=tokyonight&hide_border=true&bg_color=0d1726&title_color=7dc9ff&icon_color=7dc9ff" alt="ideas-azoff-uz" />
+    <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=azoffuz&repo=ideas-azoff-uz&theme=tokyonight&hide_border=true&bg_color=0d1726&title_color=7dc9ff&icon_color=7dc9ff" alt="ideas-azoff-uz" />
   </a>
   <a href="https://github.com/azoffuz/ffmpeg-ui">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=azoffuz&repo=ffmpeg-ui&theme=tokyonight&hide_border=true&bg_color=0d1726&title_color=7dc9ff&icon_color=7dc9ff" alt="ffmpeg-ui" />
+    <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=azoffuz&repo=ffmpeg-ui&theme=tokyonight&hide_border=true&bg_color=0d1726&title_color=7dc9ff&icon_color=7dc9ff" alt="ffmpeg-ui" />
   </a>
   <a href="https://github.com/azoffuz/discord-bot">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=azoffuz&repo=discord-bot&theme=tokyonight&hide_border=true&bg_color=0d1726&title_color=7dc9ff&icon_color=7dc9ff" alt="discord-bot" />
+    <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=azoffuz&repo=discord-bot&theme=tokyonight&hide_border=true&bg_color=0d1726&title_color=7dc9ff&icon_color=7dc9ff" alt="discord-bot" />
   </a>
 </p>
 
@@ -226,12 +226,12 @@ A suite of live, self-hosted products and services running on **Oracle Cloud** +
 <div align="center">
 
   <p align="center">
-    <img src="https://github-readme-stats.vercel.app/api?username=azoffuz&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&bg_color=0d1726&title_color=7dc9ff&text_color=d7e4f5&icon_color=7dc9ff" height="165" alt="GitHub Stats" />
+    <img src="https://github-readme-stats-fast.vercel.app/api?username=azoffuz&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&bg_color=0d1726&title_color=7dc9ff&text_color=d7e4f5&icon_color=7dc9ff" height="165" alt="GitHub Stats" />
     <img src="https://streak-stats.demolab.com?user=azoffuz&hide_border=true&background=0d1726&ring=7dc9ff&fire=22c55e&currStreakLabel=7dc9ff&sideLabels=9eb4d1&currStreakNum=f4f8ff&sideNums=f4f8ff&dates=6f86a3" height="165" alt="GitHub Streak" />
   </p>
 
   <p align="center">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=azoffuz&layout=compact&hide_border=true&langs_count=8&bg_color=0d1726&title_color=7dc9ff&text_color=d7e4f5" height="150" alt="Top Languages" />
+    <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=azoffuz&layout=compact&hide_border=true&langs_count=8&bg_color=0d1726&title_color=7dc9ff&text_color=d7e4f5" height="150" alt="Top Languages" />
   </p>
 
   <p align="center">
@@ -239,7 +239,7 @@ A suite of live, self-hosted products and services running on **Oracle Cloud** +
   </p>
 
   <p align="center">
-    <img src="https://github-profile-trophy.vercel.app/?username=azoffuz&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=6" alt="GitHub Trophies" />
+    <img src="https://github-trophies.vercel.app/?username=azoffuz&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=6" alt="GitHub Trophies" />
   </p>
 
 </div>
