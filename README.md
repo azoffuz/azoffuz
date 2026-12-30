@@ -1,261 +1,293 @@
 <div align="center">
 
-  <!-- 🎨 Animated Header Banner -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1,2,3,4&height=190&section=header&text=AZOFFUZ&fontSize=46&fontAlignY=38&animation=fadeIn" width="100%" />
+  <!-- ================= HEADER BANNER ================= -->
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:070e18,45:0f294a,100:0b5cad&height=210&section=header&text=AZOFFUZ&fontSize=58&fontColor=f4f8ff&fontAlignY=38&desc=Full-Stack%20Engineer%20%E2%80%A2%20Systems%20Builder%20%E2%80%A2%20Creator%20of%20AZOFF.UZ&descSize=17&descColor=7dc9ff&descAlignY=60&animation=fadeIn" width="100%" alt="AZOFFUZ Header" />
 
-  ### 🎮 Software Developer | 🎨 Designer | 🚀 Full-Stack & System Engineer
-
-  <p align="center">
-    <a href="https://visitcount.itsvg.in"><img src="https://visitcount.itsvg.in/api?id=azoffuz&icon=6&color=0" alt="Views" /></a>
-  </p>
-
-  ---
-
-  ## 🌐 Connect with Me (Socials)
-  
-  <p align="center">
-    <a href="https://discord.gg/pgpqGuNq6D" target="_blank"><img src="https://img.shields.io/badge/Discord-%237289DA.svg?style=for-the-badge&logo=discord&logoColor=white" /></a>
-    <a href="https://x.com/azoffuz" target="_blank"><img src="https://img.shields.io/badge/X-black.svg?style=for-the-badge&logo=X&logoColor=white" /></a>
-    <a href="https://instagram.com/azoffuz" target="_blank"><img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white" /></a>
-    <a href="https://youtube.com/@AZOFFUZ" target="_blank"><img src="https://img.shields.io/badge/YouTube-%23FF0000.svg?style=for-the-badge&logo=YouTube&logoColor=white" /></a>
-    <a href="https://twitch.tv/azoffuz" target="_blank"><img src="https://img.shields.io/badge/Twitch-%239146FF.svg?style=for-the-badge&logo=Twitch&logoColor=white" /></a>
-    <a href="https://tiktok.com/@azoffuz" target="_blank"><img src="https://img.shields.io/badge/TikTok-%23000000.svg?style=for-the-badge&logo=TikTok&logoColor=white" /></a>
-    <a href="https://reddit.com/user/azoffuz" target="_blank"><img src="https://img.shields.io/badge/Reddit-%23FF4500.svg?style=for-the-badge&logo=Reddit&logoColor=white" /></a>
-    <a href="https://facebook.com/azoffuz" target="_blank"><img src="https://img.shields.io/badge/Facebook-%231877F2.svg?style=for-the-badge&logo=Facebook&logoColor=white" /></a>
-    <a href="mailto:admin@azoff.uz"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  </p>
-
-  ---
-
-  ## 🧰 OS, Editors & Development Tools
-
-  <p align="center">
-    <img src="https://img.shields.io/badge/Fedora-51A2DA?style=for-the-badge&logo=fedora&logoColor=white" />
-    <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-    <img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white" />
-    <img src="https://img.shields.io/badge/Visual_Studio_Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white" />
-    <img src="https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge&logo=visual%20studio&logoColor=white" />
-    <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
-    <img src="https://img.shields.io/badge/Insomnia-4000BF?style=for-the-badge&logo=insomnia&logoColor=white" />
-    <img src="https://img.shields.io/badge/GitKraken-179287?style=for-the-badge&logo=gitkraken&logoColor=white" />
-    <img src="https://img.shields.io/badge/Windows_Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white" />
-  </p>
-
-  ---
-
-  ## 💻 Tech Stack & Skills
-
-  <details open>
-    <summary><b>🔥 Programming Languages</b></summary><br/>
-    <img src="https://img.shields.io/badge/C-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white" />
-    <img src="https://img.shields.io/badge/C%2B%2B-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
-    <img src="https://img.shields.io/badge/C%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white" />
-    <img src="https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" />
-    <img src="https://img.shields.io/badge/JavaScript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E" />
-    <img src="https://img.shields.io/badge/TypeScript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white" />
-    <img src="https://img.shields.io/badge/Java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white" />
-    <img src="https://img.shields.io/badge/Kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white" />
-    <img src="https://img.shields.io/badge/Go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white" />
-    <img src="https://img.shields.io/badge/Rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white" />
-    <img src="https://img.shields.io/badge/PHP-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white" />
-    <img src="https://img.shields.io/badge/Ruby-%23CC342D.svg?style=for-the-badge&logo=ruby&logoColor=white" />
-    <img src="https://img.shields.io/badge/Swift-FA7343?style=for-the-badge&logo=swift&logoColor=white" />
-    <img src="https://img.shields.io/badge/Dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white" />
-    <img src="https://img.shields.io/badge/Lua-%232C2D72.svg?style=for-the-badge&logo=lua&logoColor=white" />
-    <img src="https://img.shields.io/badge/R-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white" />
-    <img src="https://img.shields.io/badge/Scala-%23DE3423.svg?style=for-the-badge&logo=scala&logoColor=white" />
-    <img src="https://img.shields.io/badge/Perl-%2339457E.svg?style=for-the-badge&logo=perl&logoColor=white" />
-    <img src="https://img.shields.io/badge/Haskell-%235e5086.svg?style=for-the-badge&logo=haskell&logoColor=white" />
-    <img src="https://img.shields.io/badge/Elixir-%234B275F.svg?style=for-the-badge&logo=elixir&logoColor=white" />
-    <img src="https://img.shields.io/badge/Assembly-%236E4C13.svg?style=for-the-badge&logo=assemblyscript&logoColor=white" />
-    <img src="https://img.shields.io/badge/Bash-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white" />
-    <img src="https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white" />
-  </details>
+  <!-- ================= DYNAMIC TYPING ================= -->
+  <a href="https://azoff.uz">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3200&pause=1100&color=7DC9FF&center=true&vCenter=true&width=720&lines=Building+the+AZOFF.UZ+digital+ecosystem+%F0%9F%9A%80;Creator+of+Integrativ+Maktab+(mt.azoff.uz);Shipping+Android%2C+Web%2C+AI%2C+Bots+%26+Cloud+Infra;Offline+Uzbek+STT+%E2%80%A2+Security+Hardening+%E2%80%A2+Open+Source" alt="Typing SVG" />
+  </a>
 
   <br/>
 
-  <details>
-    <summary><b>🌐 Frontend & Web Technologies</b></summary><br/>
-    <img src="https://img.shields.io/badge/HTML5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white" />
-    <img src="https://img.shields.io/badge/CSS3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white" />
-    <img src="https://img.shields.io/badge/React-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB" />
-    <img src="https://img.shields.io/badge/Vue.js-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D" />
-    <img src="https://img.shields.io/badge/Angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white" />
-    <img src="https://img.shields.io/badge/Svelte-%23f1413d.svg?style=for-the-badge&logo=svelte&logoColor=white" />
-    <img src="https://img.shields.io/badge/Next.js-black?style=for-the-badge&logo=next.js&logoColor=white" />
-    <img src="https://img.shields.io/badge/Nuxt.js-%2300C58E.svg?style=for-the-badge&logo=nuxtdotjs&logoColor=white" />
-    <img src="https://img.shields.io/badge/Tailwind_CSS-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white" />
-    <img src="https://img.shields.io/badge/Bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white" />
-    <img src="https://img.shields.io/badge/SASS-hotpink.svg?style=for-the-badge&logo=SASS&logoColor=white" />
-    <img src="https://img.shields.io/badge/jQuery-%230769AD.svg?style=for-the-badge&logo=jquery&logoColor=white" />
-    <img src="https://img.shields.io/badge/Redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white" />
-    <img src="https://img.shields.io/badge/Vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white" />
-    <img src="https://img.shields.io/badge/Webpack-%238DD6F9.svg?style=for-the-badge&logo=webpack&logoColor=black" />
-    <img src="https://img.shields.io/badge/Web3.js-F16822?style=for-the-badge&logo=web3.js&logoColor=white" />
-  </details>
-
-  <br/>
-
-  <details>
-    <summary><b>⚙️ Backend, Server & CMS</b></summary><br/>
-    <img src="https://img.shields.io/badge/Node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white" />
-    <img src="https://img.shields.io/badge/Express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB" />
-    <img src="https://img.shields.io/badge/NestJS-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white" />
-    <img src="https://img.shields.io/badge/Django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white" />
-    <img src="https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi" />
-    <img src="https://img.shields.io/badge/Flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white" />
-    <img src="https://img.shields.io/badge/Spring_Boot-F2F4F9?style=for-the-badge&logo=spring-boot" />
-    <img src="https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white" />
-    <img src="https://img.shields.io/badge/Laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white" />
-    <img src="https://img.shields.io/badge/Ruby_on_Rails-%23CC0000.svg?style=for-the-badge&logo=ruby-on-rails&logoColor=white" />
-    <img src="https://img.shields.io/badge/GraphQL-%23E10098.svg?style=for-the-badge&logo=graphql&logoColor=white" />
-    <img src="https://img.shields.io/badge/Nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white" />
-    <img src="https://img.shields.io/badge/Apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white" />
-    <img src="https://img.shields.io/badge/WordPress-%23117AC9.svg?style=for-the-badge&logo=WordPress&logoColor=white" />
-    <img src="https://img.shields.io/badge/Joomla-%235091CD.svg?style=for-the-badge&logo=joomla&logoColor=white" />
-  </details>
-
-  <br/>
-
-  <details>
-    <summary><b>🗄 Databases & Caching</b></summary><br/>
-    <img src="https://img.shields.io/badge/PostgreSQL-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white" />
-    <img src="https://img.shields.io/badge/MySQL-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white" />
-    <img src="https://img.shields.io/badge/SQLite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white" />
-    <img src="https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white" />
-    <img src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white" />
-    <img src="https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white" />
-    <img src="https://img.shields.io/badge/Redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white" />
-    <img src="https://img.shields.io/badge/Firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34" />
-    <img src="https://img.shields.io/badge/Supabase-%233ECF8E.svg?style=for-the-badge&logo=supabase&logoColor=white" />
-    <img src="https://img.shields.io/badge/Snowflake-%2329B5E8.svg?style=for-the-badge&logo=snowflake&logoColor=white" />
-    <img src="https://img.shields.io/badge/ElasticSearch-005571?style=for-the-badge&logo=elasticsearch" />
-  </details>
-
-  <br/>
-
-  <details>
-    <summary><b>☁ DevOps & Cloud Services</b></summary><br/>
-    <img src="https://img.shields.io/badge/Docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white" />
-    <img src="https://img.shields.io/badge/Kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white" />
-    <img src="https://img.shields.io/badge/Amazon_AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white" />
-    <img src="https://img.shields.io/badge/Google_Cloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white" />
-    <img src="https://img.shields.io/badge/Azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white" />
-    <img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white" />
-    <img src="https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white" />
-    <img src="https://img.shields.io/badge/Vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white" />
-    <img src="https://img.shields.io/badge/Netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7" />
-    <img src="https://img.shields.io/badge/Git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white" />
-    <img src="https://img.shields.io/badge/GitHub_Actions-%232671E8.svg?style=for-the-badge&logo=githubactions&logoColor=white" />
-    <img src="https://img.shields.io/badge/GitLab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white" />
-  </details>
-
-  <br/>
-
-  <details>
-    <summary><b>🤖 Artificial Intelligence & Data Science</b></summary><br/>
-    <img src="https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white" />
-    <img src="https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white" />
-    <img src="https://img.shields.io/badge/OpenCV-%235C3EE8.svg?style=for-the-badge&logo=opencv&logoColor=white" />
-    <img src="https://img.shields.io/badge/Pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white" />
-    <img src="https://img.shields.io/badge/NumPy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white" />
-    <img src="https://img.shields.io/badge/Scikit--Learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white" />
-    <img src="https://img.shields.io/badge/NVIDIA_CUDA-000000.svg?style=for-the-badge&logo=nVIDIA&logoColor=green" />
-    <img src="https://img.shields.io/badge/Jupyter-%23F37626.svg?style=for-the-badge&logo=Jupyter&logoColor=white" />
-  </details>
-
-  <br/>
-
-  <details>
-    <summary><b>🕹 Game Development & Graphics</b></summary><br/>
-    <img src="https://img.shields.io/badge/Unity-%23000000.svg?style=for-the-badge&logo=unity&logoColor=white" />
-    <img src="https://img.shields.io/badge/Unreal_Engine-%23313131.svg?style=for-the-badge&logo=unrealengine&logoColor=white" />
-    <img src="https://img.shields.io/badge/Godot-%23FFFFFF.svg?style=for-the-badge&logo=godot-engine" />
-    <img src="https://img.shields.io/badge/OpenGL-white?logo=OpenGL&style=for-the-badge" />
-    <img src="https://img.shields.io/badge/Vulkan-red?logo=vulkan&style=for-the-badge&logoColor=white" />
-    <img src="https://img.shields.io/badge/Steam-%23000000.svg?style=for-the-badge&logo=steam&logoColor=white" />
-    <img src="https://img.shields.io/badge/Itch.io-%23FF0B34.svg?style=for-the-badge&logo=Itch.io&logoColor=white" />
-    <img src="https://img.shields.io/badge/Epic_Games-%23313131.svg?style=for-the-badge&logo=epicgames&logoColor=white" />
-  </details>
-
-  <br/>
-
-  <details>
-    <summary><b>🎨 Design, 3D & Audio Production</b></summary><br/>
-    <img src="https://img.shields.io/badge/Figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white" />
-    <img src="https://img.shields.io/badge/Adobe_Photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe-photoshop&logoColor=white" />
-    <img src="https://img.shields.io/badge/Adobe_Illustrator-%23FF9A00.svg?style=for-the-badge&logo=adobe-illustrator&logoColor=white" />
-    <img src="https://img.shields.io/badge/Adobe_Premiere_Pro-9999FF.svg?style=for-the-badge&logo=Adobe%20Premiere%20Pro&logoColor=white" />
-    <img src="https://img.shields.io/badge/Adobe_After_Effects-9999FF.svg?style=for-the-badge&logo=Adobe%20After%20Effects&logoColor=white" />
-    <img src="https://img.shields.io/badge/Adobe_Audition-9999FF.svg?style=for-the-badge&logo=Adobe%20Audition&logoColor=white" />
-    <img src="https://img.shields.io/badge/Adobe_Lightroom-31A8FF.svg?style=for-the-badge&logo=Adobe%20Lightroom&logoColor=white" />
-    <img src="https://img.shields.io/badge/Blender-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=white" />
-    <img src="https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white" />
-    <img src="https://img.shields.io/badge/GIMP-657D8B?style=for-the-badge&logo=gimp&logoColor=FFFFFF" />
-    <img src="https://img.shields.io/badge/Krita-203759?style=for-the-badge&logo=krita&logoColor=EEF37B" />
-    <img src="https://img.shields.io/badge/SketchUp-005F9E?style=for-the-badge&logo=sketchup&logoColor=white" />
-    <img src="https://img.shields.io/badge/FL_Studio-363636?style=for-the-badge&logo=fl-studio&logoColor=orange" />
-  </details>
-
-  ---
-
-  ## 🌟 Open Source & Contributions
-
-  I actively contribute to community-driven, privacy-respecting open-source software:
-
-  - 🌦️ **[Cirrus Weather (omweather)](https://github.com/woheller69/omweather):** Contributed complete Uzbek (`uz`) localization and store metadata ([PR #185](https://github.com/woheller69/omweather/pull/185)).
-  - 🌐 Localizing and expanding access to high-impact open-source tools for global and Uzbek-speaking communities.
-
-  ---
-
-  ## 🐍 GitHub Contribution Snake
-  
+  <!-- ================= LIVE STATUS BADGES ================= -->
   <p align="center">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/azoffuz/azoffuz/output/github-contribution-grid-snake-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/azoffuz/azoffuz/output/github-contribution-grid-snake.svg">
-      <img alt="github-snake" src="https://raw.githubusercontent.com/azoffuz/azoffuz/output/github-contribution-grid-snake.svg" width="100%">
-    </picture>
+    <a href="https://visitcount.itsvg.in"><img src="https://visitcount.itsvg.in/api?id=azoffuz&label=PROFILE%20VIEWS&icon=6&color=0" alt="Profile Views" /></a>
+    <a href="https://github.com/azoffuz?tab=followers"><img src="https://img.shields.io/github/followers/azoffuz?style=for-the-badge&color=0b5cad&labelColor=0d1726&logo=github" alt="Followers" /></a>
+    <a href="https://github.com/azoffuz?tab=repositories"><img src="https://img.shields.io/github/stars/azoffuz?style=for-the-badge&color=7dc9ff&labelColor=0d1726&logo=star&logoColor=white" alt="Stars" /></a>
+    <img src="https://img.shields.io/badge/LOCATION-TASHKENT%2C%20UZ-122034?style=for-the-badge&labelColor=0d1726" alt="Location" />
+    <a href="https://join.azoff.uz"><img src="https://img.shields.io/badge/TEAM-RECRUITING%20VOLUNTEERS-22c55e?style=for-the-badge&labelColor=0d1726" alt="Join AZOFF.UZ" /></a>
   </p>
 
-  ---
+  <!-- ================= QUICK LINKS BAR ================= -->
+  <p align="center">
+    <a href="https://azoff.uz"><img src="https://img.shields.io/badge/Website-azoff.uz-0b5cad?style=flat-square&logo=googlechrome&logoColor=white" /></a>
+    <a href="https://mt.azoff.uz"><img src="https://img.shields.io/badge/EdTech-mt.azoff.uz-0a2562?style=flat-square&logo=bookstack&logoColor=white" /></a>
+    <a href="https://fest.azoff.uz"><img src="https://img.shields.io/badge/Event-fest.azoff.uz-0ea5e9?style=flat-square&logo=snowflake&logoColor=white" /></a>
+    <a href="https://join.azoff.uz"><img src="https://img.shields.io/badge/Join%20Us-join.azoff.uz-16a34a?style=flat-square&logo=rocket&logoColor=white" /></a>
+    <a href="https://t.me/azoffuz"><img src="https://img.shields.io/badge/Telegram-@azoffuz-26A5E4?style=flat-square&logo=telegram&logoColor=white" /></a>
+    <a href="mailto:admin@azoff.uz"><img src="https://img.shields.io/badge/Email-admin@azoff.uz-e11d48?style=flat-square&logo=gmail&logoColor=white" /></a>
+  </p>
 
-  ## 📊 GitHub & Activity Statistics
+</div>
+
+---
+
+## `> whoami`
+
+```yaml
+name:        Azizbek (AZOFFUZ)
+role:        Full-Stack Developer • Android & Systems Builder • UI/UX Designer
+base:        Tashkent Region, Uzbekistan 🇺🇿
+ecosystem:   https://azoff.uz
+flagship:    Integrativ Maktab (https://mt.azoff.uz) — Digital Education Platform
+focus:
+  - Production Web & Mobile Apps (React, Node.js, PostgreSQL, Kotlin, Capacitor)
+  - Offline Uzbek Speech-to-Text (TinyASR / Zipformer2) & AI Workflows
+  - Cloud Infrastructure (Oracle ARM/Micro, Cloudflare Workers, Nginx, PM2, Docker)
+  - Security Hardening (JWT pinning, CSPRNG, strict CORS, rate limiting, zero-leak ops)
+  - Telegram & Discord Automation Bots
+status:      Shipping fast, building in public, and growing the AZOFF.UZ crew
+```
+
+---
+
+## 🌐 The `AZOFF.UZ` Ecosystem
+
+A suite of live, self-hosted products and services running on **Oracle Cloud** + **Cloudflare Edge**:
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🎓 <a href="https://mt.azoff.uz">Integrativ Maktab (mt.azoff.uz)</a></h3>
+      <p>Full-featured digital education & testing platform built for schools, teachers, students, and parents.</p>
+      <ul>
+        <li>Interactive tests, official QR-verified certificates & PDF reports</li>
+        <li><b>Bilim xaritasi (Skill Tree)</b> — 6 subjects × 5 progressive mastery tiers</li>
+        <li><b>Kasbga yo‘naltirish (/career)</b> — RIASEC test, 30 careers & UZ/INT universities</li>
+        <li>Virtual Labs (Chemistry, Physics, Logic, Graphing, Voice STT)</li>
+        <li>Gamification: Barg economy, Garden, Pet, Chess, Checkers, Weekly Leagues</li>
+        <li>Steam-style granular privacy settings & <b>@imaktabot</b> parent/admin bot</li>
+      </ul>
+      <p><code>React</code> <code>Node.js</code> <code>PostgreSQL</code> <code>Capacitor</code> <code>Cloudflare</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>❄️ <a href="https://fest.azoff.uz">2026 Winter Fest (fest.azoff.uz)</a></h3>
+      <p>Seasonal New Year giveaway portal integrated directly with <code>mt.azoff.uz</code> subscriptions and Telegram.</p>
+      <ul>
+        <li>Zero-ID 1-tap Telegram verification via <b>@AZOFFUZBOT</b></li>
+        <li>Real-time <code>@azoffuz</code> channel membership checks</li>
+        <li>Single-use server-signed promo codes for <b>Plus / Pro / Max</b> & <b>2026 Winter Holiday</b> badge</li>
+      </ul>
+      <br/>
+      <h3>🤝 <a href="https://join.azoff.uz">AZOFF.UZ Crew (join.azoff.uz)</a></h3>
+      <p>Volunteer recruitment portal for frontend, backend, design, AI, and content collaborators with instant private Telegram bot dispatch.</p>
+      <p><code>Node.js</code> <code>Telegram Bot API</code> <code>Nginx</code> <code>HTTPS</code></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🎙️ <a href="https://stt.azoff.uz">Uzbek Offline Voice STT (stt.azoff.uz)</a></h3>
+      <p>Lightweight self-hosted Uzbek Latin/Cyrillic/Russian speech-to-text API powered by <b>TinyASR</b> + <b>Silero VAD</b>, running smoothly on a 1 GB RAM Oracle Micro VM.</p>
+      <p><code>Python</code> <code>TinyASR</code> <code>ONNX</code> <code>systemd</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🔗 Resilient Service Discovery</h3>
+      <p>Dual-tier cache-first IP discovery system pairing an Oracle-hosted zero-dep Python endpoint (<code>connect.azoff.uz</code>) with a serverless <b>Cloudflare Worker</b> failover (<code>connect-backup.azoff.uz</code>).</p>
+      <p><code>Python</code> <code>Cloudflare Workers</code> <code>Serverless</code></p>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 🚀 Featured Open-Source Projects
+
+<p align="center">
+  <a href="https://github.com/azoffuz/azoff-launcher">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=azoffuz&repo=azoff-launcher&theme=tokyonight&hide_border=true&bg_color=0d1726&title_color=7dc9ff&icon_color=7dc9ff" alt="azoff-launcher" />
+  </a>
+  <a href="https://github.com/azoffuz/azoff-keyboard">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=azoffuz&repo=azoff-keyboard&theme=tokyonight&hide_border=true&bg_color=0d1726&title_color=7dc9ff&icon_color=7dc9ff" alt="azoff-keyboard" />
+  </a>
+  <a href="https://github.com/azoffuz/azoffgram">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=azoffuz&repo=azoffgram&theme=tokyonight&hide_border=true&bg_color=0d1726&title_color=7dc9ff&icon_color=7dc9ff" alt="azoffgram" />
+  </a>
+  <a href="https://github.com/azoffuz/ideas-azoff-uz">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=azoffuz&repo=ideas-azoff-uz&theme=tokyonight&hide_border=true&bg_color=0d1726&title_color=7dc9ff&icon_color=7dc9ff" alt="ideas-azoff-uz" />
+  </a>
+  <a href="https://github.com/azoffuz/ffmpeg-ui">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=azoffuz&repo=ffmpeg-ui&theme=tokyonight&hide_border=true&bg_color=0d1726&title_color=7dc9ff&icon_color=7dc9ff" alt="ffmpeg-ui" />
+  </a>
+  <a href="https://github.com/azoffuz/discord-bot">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=azoffuz&repo=discord-bot&theme=tokyonight&hide_border=true&bg_color=0d1726&title_color=7dc9ff&icon_color=7dc9ff" alt="discord-bot" />
+  </a>
+</p>
+
+| Repository | Stack | What It Does |
+| :--- | :---: | :--- |
+| [**azoff-launcher**](https://github.com/azoffuz/azoff-launcher) | `Kotlin` | Custom Android launcher crafted for speed & minimalist workflows |
+| [**azoff-keyboard**](https://github.com/azoffuz/azoff-keyboard) | `Kotlin` | Fast custom Android keyboard with clean Uzbek & developer ergonomics |
+| [**azoffgram**](https://github.com/azoffuz/azoffgram) | `C++` | Telegram Desktop fork customized for the AZOFF ecosystem |
+| [**ideas-azoff-uz**](https://github.com/azoffuz/ideas-azoff-uz) | `TypeScript` | Community ideas & roadmap platform for AZOFF.UZ |
+| [**trustpot**](https://github.com/azoffuz/trustpot) | `JavaScript` | Web project focused on clean UX and trust-first architecture |
+| [**inlinevoicebot**](https://github.com/azoffuz/inlinevoicebot) | `Python` | Inline Telegram voice utility bot |
+| [**telegram-moderation-bot**](https://github.com/azoffuz/telegram-moderation-bot) | `Python` | Automated moderation, anti-spam, and group management bot |
+| [**ffmpeg-ui**](https://github.com/azoffuz/ffmpeg-ui) | `Python` | Friendly graphical wrapper around FFmpeg media pipelines |
+| [**azoff-yt-down**](https://github.com/azoffuz/azoff-yt-down) | `Python` | Lightweight YouTube video/audio downloader utility |
+| [**neon-blast**](https://github.com/azoffuz/neon-blast) | `Python` | Arcade game built in Python |
+| [**discord-bot**](https://github.com/azoffuz/discord-bot) | `JavaScript` | Discord moderation, logging, welcome system & cloud deploy |
+
+---
+
+## 🌍 Open-Source Contributions
+
+- **🌦️ [omweather](https://github.com/woheller69/omweather)** — Contributed full **Uzbek (`uz`) localization** & store metadata ([PR #185](https://github.com/woheller69/omweather/pull/185)).
+- **🗺️ [Unciv](https://github.com/azoffuz/Unciv)** — Fork & experimentation on the open-source Android/Desktop remake of Civilization V.
+- **🇺🇿 Community Mission** — Expanding Uzbek language support and accessible digital tools across open-source software.
+
+---
+
+## 🛠️ Tech Stack & Arsenal
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=js,ts,py,kotlin,cpp,react,vite,tailwind,nodejs,express,postgres,sqlite,docker,nginx,linux,git,github,cloudflare,vscode,figma&perline=10&theme=dark" alt="Tech Stack Icons" />
+</p>
+
+<details>
+  <summary><b>💻 Languages & Core Runtimes</b></summary>
+  <br/>
+  <img src="https://img.shields.io/badge/JavaScript-0d1726?style=for-the-badge&logo=javascript&logoColor=F7DF1E" />
+  <img src="https://img.shields.io/badge/TypeScript-0d1726?style=for-the-badge&logo=typescript&logoColor=3178C6" />
+  <img src="https://img.shields.io/badge/Python-0d1726?style=for-the-badge&logo=python&logoColor=3776AB" />
+  <img src="https://img.shields.io/badge/Kotlin-0d1726?style=for-the-badge&logo=kotlin&logoColor=7F52FF" />
+  <img src="https://img.shields.io/badge/C%2B%2B-0d1726?style=for-the-badge&logo=cplusplus&logoColor=00599C" />
+  <img src="https://img.shields.io/badge/Java-0d1726?style=for-the-badge&logo=openjdk&logoColor=ED8B00" />
+  <img src="https://img.shields.io/badge/Bash-0d1726?style=for-the-badge&logo=gnubash&logoColor=4EAA25" />
+  <img src="https://img.shields.io/badge/PowerShell-0d1726?style=for-the-badge&logo=powershell&logoColor=5391FE" />
+</details>
+
+<details>
+  <summary><b>🎨 Frontend, Mobile & UI</b></summary>
+  <br/>
+  <img src="https://img.shields.io/badge/React-0d1726?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/Vite-0d1726?style=for-the-badge&logo=vite&logoColor=646CFF" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-0d1726?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4" />
+  <img src="https://img.shields.io/badge/Capacitor-0d1726?style=for-the-badge&logo=capacitor&logoColor=119EFF" />
+  <img src="https://img.shields.io/badge/Android-0d1726?style=for-the-badge&logo=android&logoColor=3DDC84" />
+  <img src="https://img.shields.io/badge/HTML5-0d1726?style=for-the-badge&logo=html5&logoColor=E34F26" />
+  <img src="https://img.shields.io/badge/CSS3-0d1726?style=for-the-badge&logo=css3&logoColor=1572B6" />
+  <img src="https://img.shields.io/badge/Figma-0d1726?style=for-the-badge&logo=figma&logoColor=F24E1E" />
+</details>
+
+<details>
+  <summary><b>⚙️ Backend, Data & Security</b></summary>
+  <br/>
+  <img src="https://img.shields.io/badge/Node.js-0d1726?style=for-the-badge&logo=nodedotjs&logoColor=339933" />
+  <img src="https://img.shields.io/badge/Express-0d1726?style=for-the-badge&logo=express&logoColor=FFFFFF" />
+  <img src="https://img.shields.io/badge/PostgreSQL-0d1726?style=for-the-badge&logo=postgresql&logoColor=4169E1" />
+  <img src="https://img.shields.io/badge/SQLite-0d1726?style=for-the-badge&logo=sqlite&logoColor=003B57" />
+  <img src="https://img.shields.io/badge/Supabase-0d1726?style=for-the-badge&logo=supabase&logoColor=3ECF8E" />
+  <img src="https://img.shields.io/badge/Firebase-0d1726?style=for-the-badge&logo=firebase&logoColor=FFCA28" />
+  <img src="https://img.shields.io/badge/JWT_HS256-0d1726?style=for-the-badge&logo=jsonwebtokens&logoColor=D63AFF" />
+  <img src="https://img.shields.io/badge/Telegram_Bot_API-0d1726?style=for-the-badge&logo=telegram&logoColor=26A5E4" />
+</details>
+
+<details>
+  <summary><b>☁️ Infrastructure, Cloud & AI</b></summary>
+  <br/>
+  <img src="https://img.shields.io/badge/Oracle_Cloud-0d1726?style=for-the-badge&logo=oracle&logoColor=F80000" />
+  <img src="https://img.shields.io/badge/Cloudflare_Workers-0d1726?style=for-the-badge&logo=cloudflare&logoColor=F38020" />
+  <img src="https://img.shields.io/badge/Nginx-0d1726?style=for-the-badge&logo=nginx&logoColor=009639" />
+  <img src="https://img.shields.io/badge/PM2-0d1726?style=for-the-badge&logo=pm2&logoColor=2B037A" />
+  <img src="https://img.shields.io/badge/Docker-0d1726?style=for-the-badge&logo=docker&logoColor=2496ED" />
+  <img src="https://img.shields.io/badge/Vercel-0d1726?style=for-the-badge&logo=vercel&logoColor=FFFFFF" />
+  <img src="https://img.shields.io/badge/Linux-0d1726?style=for-the-badge&logo=linux&logoColor=FCC624" />
+  <img src="https://img.shields.io/badge/Hugging_Face-0d1726?style=for-the-badge&logo=huggingface&logoColor=FFD21E" />
+  <img src="https://img.shields.io/badge/ONNX-0d1726?style=for-the-badge&logo=onnx&logoColor=005CED" />
+</details>
+
+---
+
+## 🐍 Contribution Snake
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/azoffuz/azoffuz/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/azoffuz/azoffuz/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/azoffuz/azoffuz/output/github-contribution-grid-snake-dark.svg" width="100%" />
+  </picture>
+</p>
+
+---
+
+## 📊 GitHub Analytics & Activity
+
+<div align="center">
 
   <p align="center">
-    <img src="https://github-readme-stats.vercel.app/api?username=azoffuz&theme=tokyonight&show_icons=true&hide_border=true&count_private=true" height="150" alt="Stats" />
-    <img src="https://nirzak-streak-stats.vercel.app/?user=azoffuz&theme=tokyonight&hide_border=true" height="150" alt="Streak" />
+    <img src="https://github-readme-stats.vercel.app/api?username=azoffuz&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&bg_color=0d1726&title_color=7dc9ff&text_color=d7e4f5&icon_color=7dc9ff" height="165" alt="GitHub Stats" />
+    <img src="https://streak-stats.demolab.com?user=azoffuz&hide_border=true&background=0d1726&ring=7dc9ff&fire=22c55e&currStreakLabel=7dc9ff&sideLabels=9eb4d1&currStreakNum=f4f8ff&sideNums=f4f8ff&dates=6f86a3" height="165" alt="GitHub Streak" />
   </p>
 
   <p align="center">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=azoffuz&theme=tokyonight&hide_border=true&layout=compact" height="135" alt="Top Languages" />
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=azoffuz&layout=compact&hide_border=true&langs_count=8&bg_color=0d1726&title_color=7dc9ff&text_color=d7e4f5" height="150" alt="Top Languages" />
   </p>
 
-  <!-- WakaTime Statistics -->
   <p align="center">
-    <img src="https://github-readme-stats.vercel.app/api/wakatime?username=azoffuz&theme=tokyonight&hide_border=true&layout=compact" height="135" alt="WakaTime Stats" />
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=azoffuz&bg_color=0d1726&color=7dc9ff&line=0b5cad&point=f4f8ff&area=true&area_color=0b5cad&hide_border=true&radius=12" width="100%" alt="Activity Graph" />
   </p>
 
-  ## 🏆 Achievements & Trophies
   <p align="center">
-    <img src="https://github-profile-trophy.vercel.app/?username=azoffuz&theme=onedark&no-frame=false&no-bg=true&margin-w=4" alt="Trophies" />
+    <img src="https://github-profile-trophy.vercel.app/?username=azoffuz&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=6" alt="GitHub Trophies" />
   </p>
 
-  ---
+</div>
 
-  ## 🎵 Currently Playing (Spotify)
-  <p align="center">
+---
+
+## 🎯 Current Focus (2026 → 2027)
+
+- [x] Ship **Bilim xaritasi (Skill Tree)**, **Kasbga yo‘naltirish**, **Portfolio Certificates** & **Steam-style Privacy** on `mt.azoff.uz`
+- [x] Launch **2026 Winter Fest** (`fest.azoff.uz`) with zero-ID Telegram verification & **Free / Plus / Pro / Max** tiers
+- [x] Deploy **Uzbek Offline Voice STT** (`stt.azoff.uz`) on a 1 GB RAM Oracle Micro VM
+- [x] Build resilient dual-tier discovery (**Oracle + Cloudflare Workers failover**)
+- [ ] Scale the **AZOFF.UZ** volunteer community (`join.azoff.uz`)
+- [ ] Add **AI Test Generator** & **2026 Wrapped** annual summary cards to `mt.azoff.uz`
+- [ ] Experiment with **FLUX.1-dev** / GPU pipelines for studio-grade visuals
+
+---
+
+## 🎧 Recently Played & Support
+
+<div align="center">
+  <p>
     <a href="https://open.spotify.com/user/azoffuz">
       <img src="https://spotify-recently-played-readme.vercel.app/api?user=azoffuz&count=1" alt="Spotify Recently Played" />
     </a>
   </p>
-
-  ---
-
-  ## ☕ Support & Sponsorship
-  
-  <a href="https://buymeacoffee.com/azoffuz" target="_blank">
-    <img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black" alt="Buy Me A Coffee" />
-  </a>
-
+  <p>
+    <a href="https://buymeacoffee.com/azoffuz" target="_blank">
+      <img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=070e18" alt="Buy Me A Coffee" />
+    </a>
+  </p>
 </div>
+
+---
+
+## 🤝 Connect with Me
+
+<p align="center">
+  <a href="https://t.me/azoffuz" target="_blank"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" /></a>
+  <a href="https://t.me/Integrativ_Maktab" target="_blank"><img src="https://img.shields.io/badge/Integrativ_Maktab-0b5cad?style=for-the-badge&logo=telegram&logoColor=white" /></a>
+  <a href="https://discord.gg/pgpqGuNq6D" target="_blank"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" /></a>
+  <a href="https://youtube.com/@AZOFFUZ" target="_blank"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" /></a>
+  <a href="https://instagram.com/azoffuz" target="_blank"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+  <a href="https://x.com/azoffuz" target="_blank"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" /></a>
+  <a href="https://twitch.tv/azoffuz" target="_blank"><img src="https://img.shields.io/badge/Twitch-9146FF?style=for-the-badge&logo=twitch&logoColor=white" /></a>
+  <a href="https://tiktok.com/@azoffuz" target="_blank"><img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" /></a>
+  <a href="mailto:admin@azoff.uz"><img src="https://img.shields.io/badge/Email-admin@azoff.uz-e11d48?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+</p>
+
+<!-- ================= FOOTER BANNER ================= -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b5cad,55:0f294a,100:070e18&height=120&section=footer&text=Thanks%20for%20visiting%20%E2%80%A2%20Keep%20Building!&fontSize=18&fontColor=7dc9ff&fontAlignY=68" width="100%" alt="Footer" />
