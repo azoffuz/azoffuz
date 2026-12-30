@@ -40,9 +40,8 @@ base:        Tashkent Region, Uzbekistan 🇺🇿
 ecosystem:   https://azoff.uz
 focus:
   - Production Web & Mobile Apps (React, Node.js, PostgreSQL, Kotlin, Capacitor)
-  - Offline Uzbek Speech-to-Text (TinyASR / Zipformer2) & AI Workflows
-  - Cloud Infrastructure (Oracle ARM/Micro, Cloudflare Workers, Nginx, PM2, Docker)
-  - Security Hardening (JWT pinning, CSPRNG, strict CORS, rate limiting, zero-leak ops)
+  - Offline Uzbek Speech-to-Text & AI Workflows
+  - Cloud Infrastructure, Automation & Security Hardening
   - Telegram & Discord Automation Bots
 status:      Shipping fast, building in public, and growing the AZOFF.UZ crew
 ```
@@ -51,31 +50,31 @@ status:      Shipping fast, building in public, and growing the AZOFF.UZ crew
 
 ## 🌐 The `AZOFF.UZ` Ecosystem
 
-A suite of live, self-hosted products and services running on **Oracle Cloud** + **Cloudflare Edge**:
+A suite of live products, tools, and developer utilities:
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <h3>🤝 <a href="https://join.azoff.uz">AZOFF.UZ Crew (join.azoff.uz)</a></h3>
-      <p>Volunteer recruitment portal for frontend, backend, design, AI, and content collaborators with instant private Telegram bot dispatch.</p>
-      <p><code>Node.js</code> <code>Telegram Bot API</code> <code>Nginx</code> <code>HTTPS</code></p>
+      <p>Volunteer recruitment portal for frontend, backend, design, AI, and content collaborators.</p>
+      <p><code>Node.js</code> <code>Telegram Bot API</code> <code>Web</code></p>
     </td>
     <td width="50%" valign="top">
       <h3>💡 <a href="https://ideas.azoff.uz">Ideas Hub (ideas.azoff.uz)</a></h3>
       <p>Community ideas & public roadmap platform where collaborators propose, vote, and track upcoming AZOFF.UZ tools.</p>
-      <p><code>TypeScript</code> <code>React</code> <code>Cloudflare</code></p>
+      <p><code>TypeScript</code> <code>React</code> <code>Web</code></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🎙️ <a href="https://stt.azoff.uz">Uzbek Offline Voice STT (stt.azoff.uz)</a></h3>
-      <p>Lightweight self-hosted Uzbek Latin/Cyrillic/Russian speech-to-text API powered by <b>TinyASR</b> + <b>Silero VAD</b>, running smoothly on a 1 GB RAM Oracle Micro VM.</p>
-      <p><code>Python</code> <code>TinyASR</code> <code>ONNX</code> <code>systemd</code></p>
+      <h3>🎙️ <a href="https://stt.azoff.uz">Uzbek Voice STT (stt.azoff.uz)</a></h3>
+      <p>Fast Uzbek Latin/Cyrillic/Russian speech-to-text service built for lightweight apps and bots.</p>
+      <p><code>Python</code> <code>AI</code> <code>API</code></p>
     </td>
     <td width="50%" valign="top">
-      <h3>🔗 Resilient Service Discovery</h3>
-      <p>Dual-tier cache-first IP discovery system pairing an Oracle-hosted zero-dep Python endpoint (<code>connect.azoff.uz</code>) with a serverless <b>Cloudflare Worker</b> failover (<code>connect-backup.azoff.uz</code>).</p>
-      <p><code>Python</code> <code>Cloudflare Workers</code> <code>Serverless</code></p>
+      <h3>🧩 Open-Source Tools & Bots</h3>
+      <p>Android utilities, desktop apps, and automation bots built for speed, clean UI, and practical daily workflows.</p>
+      <p><code>Kotlin</code> <code>C++</code> <code>Python</code> <code>JavaScript</code></p>
     </td>
   </tr>
 </table>
@@ -229,9 +228,8 @@ A suite of live, self-hosted products and services running on **Oracle Cloud** +
 
 ## 🎯 Current Focus (2026 → 2027)
 
-- [x] Deploy **Uzbek Offline Voice STT** (`stt.azoff.uz`) on a 1 GB RAM Oracle Micro VM
-- [x] Build resilient dual-tier discovery (**Oracle + Cloudflare Workers failover**)
 - [x] Launch **AZOFF.UZ Crew** volunteer portal (`join.azoff.uz`)
+- [x] Ship **Uzbek Voice STT** (`stt.azoff.uz`)
 - [ ] Scale the **AZOFF.UZ** open-source & volunteer community
 - [ ] Expand **azoff-launcher**, **azoff-keyboard**, and **azoffgram**
 - [ ] Experiment with **FLUX.1-dev** / GPU pipelines for studio-grade visuals
