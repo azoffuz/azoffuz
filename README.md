@@ -5,7 +5,7 @@
 
   <!-- ================= DYNAMIC TYPING ================= -->
   <a href="https://azoff.uz">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3200&pause=1100&color=7DC9FF&center=true&vCenter=true&width=720&lines=Building+the+AZOFF.UZ+digital+ecosystem+%F0%9F%9A%80;Creator+of+Integrativ+Maktab+(mt.azoff.uz);Shipping+Android%2C+Web%2C+AI%2C+Bots+%26+Cloud+Infra;Offline+Uzbek+STT+%E2%80%A2+Security+Hardening+%E2%80%A2+Open+Source" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3200&pause=1100&color=7DC9FF&center=true&vCenter=true&width=720&lines=Building+the+AZOFF.UZ+digital+ecosystem+%F0%9F%9A%80;Shipping+Android%2C+Web%2C+AI%2C+Bots+%26+Cloud+Infra;Offline+Uzbek+STT+%E2%80%A2+Security+Hardening+%E2%80%A2+Open+Source" alt="Typing SVG" />
   </a>
 
   <br/>
@@ -22,8 +22,6 @@
   <!-- ================= QUICK LINKS BAR ================= -->
   <p align="center">
     <a href="https://azoff.uz"><img src="https://img.shields.io/badge/Website-azoff.uz-0b5cad?style=flat-square&logo=googlechrome&logoColor=white" /></a>
-    <a href="https://mt.azoff.uz"><img src="https://img.shields.io/badge/EdTech-mt.azoff.uz-0a2562?style=flat-square&logo=bookstack&logoColor=white" /></a>
-    <a href="https://fest.azoff.uz"><img src="https://img.shields.io/badge/Event-fest.azoff.uz-0ea5e9?style=flat-square&logo=snowflake&logoColor=white" /></a>
     <a href="https://join.azoff.uz"><img src="https://img.shields.io/badge/Join%20Us-join.azoff.uz-16a34a?style=flat-square&logo=rocket&logoColor=white" /></a>
     <a href="https://t.me/azoffuz"><img src="https://img.shields.io/badge/Telegram-@azoffuz-26A5E4?style=flat-square&logo=telegram&logoColor=white" /></a>
     <a href="mailto:admin@azoff.uz"><img src="https://img.shields.io/badge/Email-admin@azoff.uz-e11d48?style=flat-square&logo=gmail&logoColor=white" /></a>
@@ -40,7 +38,6 @@ name:        Azizbek (AZOFFUZ)
 role:        Full-Stack Developer • Android & Systems Builder • UI/UX Designer
 base:        Tashkent Region, Uzbekistan 🇺🇿
 ecosystem:   https://azoff.uz
-flagship:    Integrativ Maktab (https://mt.azoff.uz) — Digital Education Platform
 focus:
   - Production Web & Mobile Apps (React, Node.js, PostgreSQL, Kotlin, Capacitor)
   - Offline Uzbek Speech-to-Text (TinyASR / Zipformer2) & AI Workflows
@@ -59,30 +56,14 @@ A suite of live, self-hosted products and services running on **Oracle Cloud** +
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🎓 <a href="https://mt.azoff.uz">Integrativ Maktab (mt.azoff.uz)</a></h3>
-      <p>Full-featured digital education & testing platform built for schools, teachers, students, and parents.</p>
-      <ul>
-        <li>Interactive tests, official QR-verified certificates & PDF reports</li>
-        <li><b>Bilim xaritasi (Skill Tree)</b> — 6 subjects × 5 progressive mastery tiers</li>
-        <li><b>Kasbga yo‘naltirish (/career)</b> — RIASEC test, 30 careers & UZ/INT universities</li>
-        <li>Virtual Labs (Chemistry, Physics, Logic, Graphing, Voice STT)</li>
-        <li>Gamification: Barg economy, Garden, Pet, Chess, Checkers, Weekly Leagues</li>
-        <li>Steam-style granular privacy settings & <b>@imaktabot</b> parent/admin bot</li>
-      </ul>
-      <p><code>React</code> <code>Node.js</code> <code>PostgreSQL</code> <code>Capacitor</code> <code>Cloudflare</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>❄️ <a href="https://fest.azoff.uz">2026 Winter Fest (fest.azoff.uz)</a></h3>
-      <p>Seasonal New Year giveaway portal integrated directly with <code>mt.azoff.uz</code> subscriptions and Telegram.</p>
-      <ul>
-        <li>Zero-ID 1-tap Telegram verification via <b>@AZOFFUZBOT</b></li>
-        <li>Real-time <code>@azoffuz</code> channel membership checks</li>
-        <li>Single-use server-signed promo codes for <b>Plus / Pro / Max</b> & <b>2026 Winter Holiday</b> badge</li>
-      </ul>
-      <br/>
       <h3>🤝 <a href="https://join.azoff.uz">AZOFF.UZ Crew (join.azoff.uz)</a></h3>
       <p>Volunteer recruitment portal for frontend, backend, design, AI, and content collaborators with instant private Telegram bot dispatch.</p>
       <p><code>Node.js</code> <code>Telegram Bot API</code> <code>Nginx</code> <code>HTTPS</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>💡 <a href="https://ideas.azoff.uz">Ideas Hub (ideas.azoff.uz)</a></h3>
+      <p>Community ideas & public roadmap platform where collaborators propose, vote, and track upcoming AZOFF.UZ tools.</p>
+      <p><code>TypeScript</code> <code>React</code> <code>Cloudflare</code></p>
     </td>
   </tr>
   <tr>
@@ -248,12 +229,11 @@ A suite of live, self-hosted products and services running on **Oracle Cloud** +
 
 ## 🎯 Current Focus (2026 → 2027)
 
-- [x] Ship **Bilim xaritasi (Skill Tree)**, **Kasbga yo‘naltirish**, **Portfolio Certificates** & **Steam-style Privacy** on `mt.azoff.uz`
-- [x] Launch **2026 Winter Fest** (`fest.azoff.uz`) with zero-ID Telegram verification & **Free / Plus / Pro / Max** tiers
 - [x] Deploy **Uzbek Offline Voice STT** (`stt.azoff.uz`) on a 1 GB RAM Oracle Micro VM
 - [x] Build resilient dual-tier discovery (**Oracle + Cloudflare Workers failover**)
-- [ ] Scale the **AZOFF.UZ** volunteer community (`join.azoff.uz`)
-- [ ] Add **AI Test Generator** & **2026 Wrapped** annual summary cards to `mt.azoff.uz`
+- [x] Launch **AZOFF.UZ Crew** volunteer portal (`join.azoff.uz`)
+- [ ] Scale the **AZOFF.UZ** open-source & volunteer community
+- [ ] Expand **azoff-launcher**, **azoff-keyboard**, and **azoffgram**
 - [ ] Experiment with **FLUX.1-dev** / GPU pipelines for studio-grade visuals
 
 ---
@@ -279,7 +259,6 @@ A suite of live, self-hosted products and services running on **Oracle Cloud** +
 
 <p align="center">
   <a href="https://t.me/azoffuz" target="_blank"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" /></a>
-  <a href="https://t.me/Integrativ_Maktab" target="_blank"><img src="https://img.shields.io/badge/Integrativ_Maktab-0b5cad?style=for-the-badge&logo=telegram&logoColor=white" /></a>
   <a href="https://discord.gg/pgpqGuNq6D" target="_blank"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" /></a>
   <a href="https://youtube.com/@AZOFFUZ" target="_blank"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" /></a>
   <a href="https://instagram.com/azoffuz" target="_blank"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
